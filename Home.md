@@ -19,3 +19,4 @@ The module has the following features:
 - power supply resistant to SEU/SEL with critical rail monitoring
 - fully redundant architecture
 
+![Module render](https://user-images.githubusercontent.com/4325054/69380422-ab8bcf80-0cb2-11ea-844d-937fd8c2db86.png)
